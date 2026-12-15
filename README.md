@@ -28,7 +28,7 @@ Fine-tuning improved YOLO26n-Depth's depth prediction performance. Depth Anythin
 
 ## Live Demonstration
 
-![Live Demonstration](live-demo.jpg)
+![Live Demonstration](live-demo.png)
 
 ## Technologies
 
@@ -37,11 +37,11 @@ Python · PyTorch · Ultralytics · Hugging Face Transformers · Google Colab
 ## Links
 - **Repo:** [NYU Depth App](https://github.com/Reserted/nyu-depth-app)
 - **Huggingface:** [NYU Depth App](https://huggingface.co/spaces/reserted1/Depth_Estimation)
-- 
+  
 ## Collaborators
 
-- **[Sevare](https://github.com/Reserted)**
-- **[Llesis](https://github.com/Hanani-bee)**
-- **[Ragot](https://github.com/JadeNatasha)**
+- **[Sevare](https://reserted.github.io/Data-Science-Portfolio/)**
+- **[Llesis](https://hanani-bee.github.io/Hannah-s-Portfolio/)**
+- **[Ragot](https://jadenatasha.github.io/Portfolio/intro.html)**
 - **[Bajao](GITHUB_PROFILE_URL)**
-- **[Mallari](https://github.com/mallariroquekyle-prog)**
+- **[Mallari](https://mallariroquekyle-prog.github.io/ds-portfolio/intro.html)**
