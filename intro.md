@@ -78,7 +78,8 @@ The general goal of this study is to develop and evaluate a YOLO26n-based monocu
 
 The study fine-tuned YOLO26n-depth on NYU Depth V2 and compared it with two pretrained models. Figure 1 shows the process from data preparation to evaluation.
 
-![Figure_1](figure_1.png)
+![Figure_1](<Untitled design (1).png>) <br>
+
 **Figure 1.** Overall Workflow for YOLO26n-depth Fine-Tuning and Model Evaluation
 
 ### 4.2 Dataset and Preprocessing
@@ -175,7 +176,11 @@ Efficiency was compared using parameter count, GFLOPs, and median inference time
 
 ## 5. Results and Discussion
 
-The three models were evaluated using 654 test images from the NYU Depth V2 dataset to compare their performance in monocular depth estimation. The evaluation focused on depth accuracy, prediction error, and computational efficiency.
+The three models were evaluated using 654 test images from the NYU Depth V2 dataset to compare their performance in monocular depth estimation. The evaluation focused on depth accuracy, prediction error, and computational efficiency. A live demonstration was also conducted to showcase the model's depth estimation process using an RGB image and its corresponding depth map prediction. Figure 2 shows the model demonstration.
+
+![Live Demonstration of the Monocular Depth Estimation Model](live-demo.png)
+
+**Figure 2.** Live Demonstration of the Monocular Depth Estimation Model
 
 **Table 6.** Comparison of Depth Estimation Performance
 
