@@ -78,7 +78,7 @@ The general goal of this study is to develop and evaluate a YOLO26n-based monocu
 
 The study fine-tuned YOLO26n-depth on NYU Depth V2 and compared it with two pretrained models. Figure 1 shows the process from data preparation to evaluation.
 
-![Figure_1](<Untitled design (1).png>) <br>
+![Figure_1](figure_1.png) <br>
 
 **Figure 1.** Overall Workflow for YOLO26n-depth Fine-Tuning and Model Evaluation
 
