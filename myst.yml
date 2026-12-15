@@ -15,7 +15,7 @@ site:
   options:
     #style: styles.css
     logo_text: "Group 4 - Case Study"
-    #logo: assets/logo.png
+    logo: assets/logo.png
     favicon: logo.png
   parts:
     primary_sidebar_footer: "Sevare | Llesis | Ragot | Bajao | Mallari"
